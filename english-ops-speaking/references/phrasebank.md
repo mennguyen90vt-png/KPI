@@ -1,10 +1,25 @@
 # Phrasebank – Tiếng Anh vận hành
 
 ## Mục lục
+0. Bộ câu sống còn A2 (TOEIC ~400)
 1. Chức năng giao tiếp
 2. Từ vựng theo mảng vận hành
 3. Nói về số liệu & xu hướng
 4. Lỗi hay gặp của người Việt
+
+## 0. Bộ câu sống còn cho TOEIC ~400 (A2)
+- "Good morning. This is ___ from the warehouse."
+- "The order is ready / not ready yet."
+- "Sorry, the delivery is late. It will arrive on Friday."
+- "We have a problem with the stock. We have only 50 boxes."
+- "Can you send me the price list, please?"
+- "How many do you need? When do you need them?"
+- "I will check and call you back today."
+- "Could you say that again, please?"
+- "I don't understand. Can you speak more slowly?"
+- "Let me repeat: 100 boxes, on Monday, to Hanoi."
+- "The machine is broken. We are fixing it now."
+- "Thank you for waiting. Is there anything else?"
 
 ## 1. Chức năng giao tiếp
 **Báo cáo tiến độ**
