@@ -46,3 +46,18 @@ Mở chat với bất kỳ AI nào, dán nội dung file `english-ops-speaking/S
 - Dùng tình huống thật ở công ty bạn (tên hàng, số liệu giả lập tương tự).
 - Ghi lại câu AI sửa vào sổ tay, ôn lại trước buổi sau.
 - Đừng sợ sai: chế độ mặc định sửa sau khi nói xong để bạn giữ mạch.
+
+---
+
+# Skill thứ 2: english-ops-curriculum (giáo trình 4 kỹ năng)
+Giáo trình 12 tuần cho 4 nhóm kỹ năng: đọc hiểu quy trình/hợp đồng/báo cáo, viết email, thuyết trình số liệu, điều phối và đàm phán.
+
+**Cài đặt:** giống skill 1. Upload `english-ops-curriculum.skill` lên claude.ai, hoặc chép thư mục `english-ops-curriculum` vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
+
+**Cách dùng:**
+- "Bắt đầu giáo trình, TOEIC 400" → học từ tuần 1 theo lộ trình.
+- "Học module email, hôm nay xin gia hạn giao hàng"
+- "Đây là email của mình, sửa giúp" (dán email đã ẩn thông tin nhạy cảm)
+- "Cho mình đoạn hợp đồng giả lập để tập đọc"
+- "Kiểm tra mini module thuyết trình"
+- Muốn nhập vai nói tự do: dùng skill `english-ops-speaking`.
