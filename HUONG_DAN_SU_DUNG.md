@@ -61,3 +61,14 @@ Giáo trình 12 tuần cho 4 nhóm kỹ năng: đọc hiểu quy trình/hợp đ
 - "Cho mình đoạn hợp đồng giả lập để tập đọc"
 - "Kiểm tra mini module thuyết trình"
 - Muốn nhập vai nói tự do: dùng skill `english-ops-speaking`.
+
+---
+
+# Skill thứ 3: english-teacher-ai (cô giáo AI Teacher Anna)
+Cô giáo trò chuyện trực tiếp, dẫn dắt từng bước: khởi động → bài mới → hội thoại ngắn → sửa lỗi → tổng kết.
+
+**Cài đặt:** `git pull`, rồi chạy trong PowerShell:
+`Copy-Item -Recurse -Force .\english-teacher-ai $env:USERPROFILE\.claude\skills\`
+Hoặc upload `english-teacher-ai.skill`. Sau đó gõ `/reload-skills`.
+
+**Cách dùng:** gõ `/english-teacher-ai Dạy mình tiếng Anh, TOEIC 400.` rồi trả lời cô từng câu.
